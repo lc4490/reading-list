@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Leo's Reading List",
+  title: "Leo's Library",
   description: "What Leo is reading, with notes and ratings.",
 };
 

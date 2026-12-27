@@ -1,4 +1,4 @@
-# Leo's Reading List
+# Leo's Library
 
 https://leos-reading-list.vercel.app. Pushing to `main` updates the site.
 

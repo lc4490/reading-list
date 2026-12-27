@@ -97,7 +97,7 @@ export default function BookPage({
     <main className="book">
       <nav className="bar">
         <button className="link" onClick={onClose}>
-          ‹ Reading List
+          ‹ Library
         </button>
         {admin && !editing && note !== null && (
           <button className="link" onClick={() => edit(drafts.get(key) ?? note)}>

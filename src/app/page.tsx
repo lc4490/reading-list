@@ -47,8 +47,8 @@ export default function ReadingListApp() {
   useLayoutEffect(() => {
     window.scrollTo(0, active ? 0 : shelfScroll.current);
     document.title = active
-      ? `${active.title} · Leo's Reading List`
-      : "Leo's Reading List";
+      ? `${active.title} · Leo's Library`
+      : "Leo's Library";
   }, [active]);
 
   return (
@@ -145,7 +145,7 @@ function Shelf({ onOpen }: { onOpen: () => void }) {
   return (
     <main className="shelf">
       <header className="head">
-        <h1>Leo&rsquo;s Reading List</h1>
+        <h1>Leo&rsquo;s Library</h1>
         <button
           className="chip"
           aria-pressed={photos}
