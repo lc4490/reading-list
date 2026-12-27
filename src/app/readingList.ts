@@ -503,14 +503,6 @@ export const READING_LIST: Book[] = [
     category: "modern",
   },
   {
-    title: "Faust",
-    author: "Johann Wolfgang von Goethe",
-    translation: "(translated by David Luke)",
-    year: 1832,
-    genre: "literature",
-    category: "modern",
-  },
-  {
     title: "Communist Manifesto",
     author: "Karl Marx",
     year: 1848,
@@ -547,6 +539,14 @@ export const READING_LIST: Book[] = [
   },
 
   // --- NOT ON THE LIST FOR NOW ---
+  // {
+  //   title: "Faust",
+  //   author: "Johann Wolfgang von Goethe",
+  //   translation: "(translated by David Luke)",
+  //   year: 1832,
+  //   genre: "literature",
+  //   category: "modern",
+  // },
   // {
   //   id: "eusebius-constantine",
   //   title: "The Life of Constantine",
