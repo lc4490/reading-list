@@ -437,7 +437,7 @@ export const READING_LIST: Book[] = [
     category: "abrahamic",
   },
   {
-    title: "The Muqaddimah (Dawood abridged)",
+    title: "The Muqaddimah",
     author: "Ibn Khaldun",
     year: 1377,
     genre: "history",
@@ -459,7 +459,7 @@ export const READING_LIST: Book[] = [
     category: "abrahamic",
   },
   {
-    title: "Institutes (McKim abridged)",
+    title: "Institutes of the Christian Religion",
     author: "John Calvin",
     year: 1559,
     genre: "philosophy",
@@ -475,7 +475,7 @@ export const READING_LIST: Book[] = [
 
   // --- MODERN ---
   {
-    title: "Leviathan (Parts I–II)",
+    title: "Leviathan",
     author: "Thomas Hobbes",
     year: 1651,
     genre: "philosophy",
