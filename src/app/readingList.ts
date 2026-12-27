@@ -14,7 +14,7 @@ export const READING_LIST: Book[] = [
     done: true,
     cover: "/covers/iliad.jpeg",
     link: "https://www.amazon.com/Iliad-Homer/dp/1324001801",
-    spine: "/spines/iliad-spine.png",
+    spine: "/spines/iliad-spine.jpg",
     rating: 5,
   },
   {
@@ -28,7 +28,7 @@ export const READING_LIST: Book[] = [
     done: true,
     cover: "/covers/odyssey.jpeg",
     link: "https://www.amazon.com/Odyssey-Homer/dp/0393089053",
-    spine: "/spines/odyssey-spine.jpeg",
+    spine: "/spines/odyssey-spine.jpg",
     rating: 4,
   },
   {
@@ -85,7 +85,7 @@ export const READING_LIST: Book[] = [
     done: true,
     cover: "/covers/thucydides.jpg",
     link: "https://www.amazon.com/History-Peloponnesian-War-Thucydides/dp/0140440399",
-    spine: "/spines/thucydides-spine.jpeg",
+    spine: "/spines/thucydides-spine.jpg",
     rating: 5,
   },
   {
@@ -212,7 +212,7 @@ export const READING_LIST: Book[] = [
     notesPath: "/notes/odes.md",
     cover: "/covers/odes.jpg",
     link: "https://www.amazon.com/Odes-Horace/dp/0374525722/",
-    spine: "/spines/odes-spine.png",
+    spine: "/spines/odes-spine.jpg",
     rating: 4.5,
   },
   {
@@ -274,6 +274,7 @@ export const READING_LIST: Book[] = [
     year: 100,
     genre: "history",
     category: "roman",
+    reading: true,
   },
   {
     title: "Plutarch's Lives Volume 2",

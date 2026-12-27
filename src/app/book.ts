@@ -7,6 +7,7 @@ export type Book = {
   category: string;
   notesPath?: string;
   done?: boolean;
+  reading?: boolean;
   cover?: string;
   link?: string;
   spine?: string;
