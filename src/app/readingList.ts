@@ -271,7 +271,7 @@ export const READING_LIST: Book[] = [
   {
     title: "Plutarch's Lives Volume 1",
     author: "Plutarch",
-    year: 100,
+    year: 120,
     genre: "history",
     category: "roman",
     reading: true,
@@ -279,7 +279,7 @@ export const READING_LIST: Book[] = [
   {
     title: "Plutarch's Lives Volume 2",
     author: "Plutarch",
-    year: 100,
+    year: 120,
     genre: "history",
     category: "roman",
   },
@@ -325,7 +325,7 @@ export const READING_LIST: Book[] = [
   {
     title: "The Annals and The Histories",
     author: "Tacitus",
-    year: 110,
+    year: 120,
     genre: "history",
     category: "roman",
   },
@@ -342,7 +342,7 @@ export const READING_LIST: Book[] = [
   {
     title: "The Jewish War",
     author: "Josephus",
-    year: 75,
+    year: 79,
     genre: "history",
     category: "roman",
   },
@@ -374,49 +374,179 @@ export const READING_LIST: Book[] = [
   {
     title: "Meditations",
     author: "Marcus Aurelius",
-    year: 170,
+    year: 180,
     genre: "philosophy",
     category: "roman",
   },
   {
     title: "The Enneads",
     author: "Plotinus",
-    year: 270,
+    year: 301,
     genre: "philosophy",
     category: "roman",
   },
 
-  // --- Christian ---
-  // BIBLES
+  // --- ABRAHAMIC ---
   {
-    title: "The Holy Bible",
+    title: "The Bible",
     author: "Various",
     year: 325,
     genre: "literature",
-    category: "christian",
+    category: "abrahamic",
   },
   {
-    title: "The Dead Sea Scrolls",
+    title: "Dead Sea Scrolls",
     author: "Various",
     year: 325,
     genre: "literature",
-    category: "christian",
+    category: "abrahamic",
   },
   {
-    title: "The Nag Hammadi Scriptures",
+    title: "Nag Hammadi Scriptures",
     author: "Various",
     year: 325,
     genre: "literature",
-    category: "christian",
+    category: "abrahamic",
   },
-  // EARLY CHRISTIAN HISTORY
   {
     title: "Ecclesiastical History",
     author: "Eusebius",
     year: 325,
     genre: "history",
-    category: "christian",
+    category: "abrahamic",
   },
+  {
+    title: "Confessions",
+    author: "Saint Augustine",
+    year: 400,
+    genre: "philosophy",
+    category: "abrahamic",
+  },
+  {
+    title: "City of God",
+    author: "Saint Augustine",
+    year: 426,
+    genre: "philosophy",
+    category: "abrahamic",
+  },
+  {
+    title: "The Qur'an",
+    author: "Muhammad",
+    year: 650,
+    genre: "literature",
+    category: "abrahamic",
+  },
+  {
+    title: "The Muqaddimah (Dawood abridged)",
+    author: "Ibn Khaldun",
+    year: 1377,
+    genre: "history",
+    category: "abrahamic",
+  },
+  {
+    title: "Selected Writings",
+    author: "Thomas Aquinas",
+    translation: "(translated by Ralph McInerny)",
+    year: 1273,
+    genre: "philosophy",
+    category: "abrahamic",
+  },
+  {
+    title: "Divine Comedy",
+    author: "Dante Alighieri",
+    year: 1321,
+    genre: "literature",
+    category: "abrahamic",
+  },
+  {
+    title: "Institutes (McKim abridged)",
+    author: "John Calvin",
+    year: 1559,
+    genre: "philosophy",
+    category: "abrahamic",
+  },
+  {
+    title: "Paradise Lost",
+    author: "John Milton",
+    year: 1674,
+    genre: "literature",
+    category: "abrahamic",
+  },
+
+  // --- MODERN ---
+  {
+    title: "Leviathan (Parts I–II)",
+    author: "Thomas Hobbes",
+    year: 1651,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "Second Treatise of Government",
+    author: "John Locke",
+    year: 1690,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "Basic Political Writings",
+    author: "Jean-Jacques Rousseau",
+    year: 1762,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "Groundwork of the Metaphysics of Morals",
+    author: "Immanuel Kant",
+    year: 1785,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "Faust",
+    author: "Johann Wolfgang von Goethe",
+    translation: "(translated by David Luke)",
+    year: 1832,
+    genre: "literature",
+    category: "modern",
+  },
+  {
+    title: "Communist Manifesto",
+    author: "Karl Marx",
+    year: 1848,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "The Brothers Karamazov",
+    author: "Fyodor Dostoevsky",
+    year: 1880,
+    genre: "literature",
+    category: "modern",
+  },
+  {
+    title: "On the Genealogy of Morals",
+    author: "Friedrich Nietzsche",
+    year: 1887,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "The Protestant Ethic and the Spirit of Capitalism",
+    author: "Max Weber",
+    year: 1905,
+    genre: "philosophy",
+    category: "modern",
+  },
+  {
+    title: "Civilization and Its Discontents",
+    author: "Sigmund Freud",
+    year: 1930,
+    genre: "philosophy",
+    category: "modern",
+  },
+
+  // --- NOT ON THE LIST FOR NOW ---
   // {
   //   id: "eusebius-constantine",
   //   title: "The Life of Constantine",
@@ -437,22 +567,6 @@ export const READING_LIST: Book[] = [
 
   //   done: false,
   // },
-  // AUGUSTINE PHILOSOPHY
-  {
-    title: "Confessions",
-    author: "Saint Augustine",
-    year: 400,
-    genre: "philosophy",
-    category: "christian",
-  },
-  {
-    title: "City of God",
-    author: "Saint Augustine",
-    year: 426,
-    genre: "philosophy",
-    category: "christian",
-  },
-  // POST-AUGUSTIAN HISTORY
   // {
   //   id: "secret-history",
   //   title: "The Secret History",
@@ -463,14 +577,6 @@ export const READING_LIST: Book[] = [
 
   //   done: false,
   // },
-  // --- ISLAM ---
-  {
-    title: "The Qur'an",
-    author: "Muhammad",
-    year: 632,
-    genre: "literature",
-    category: "islamic",
-  },
   // {
   //   title: "The Virtuous City",
   //   author: "Al-Farabi",
@@ -506,60 +612,41 @@ export const READING_LIST: Book[] = [
   //   genre: "philosophy",
   //   category: "islamic",
   // },
-
-  {
-    title: "The Essential Rumi",
-    author: "Rumi",
-    year: 1273,
-    genre: "philosophy",
-    category: "islamic",
-  },
-  {
-    title: "The Muqaddimah",
-    author: "Ibn Khaldun",
-    year: 1377,
-    genre: "history",
-    category: "islamic",
-  },
-
-  // --- RENAISSANCE ---
-  {
-    title: "Divine Comedy",
-    author: "Dante Alighieri",
-    year: 1320,
-    genre: "literature",
-    category: "renaissance",
-  },
-  {
-    title: "The Canterbury Tales",
-    author: "Geoffrey Chaucer",
-    year: 1400,
-    genre: "literature",
-    category: "renaissance",
-  },
-  {
-    title: "The Prince and Discourses on Livy",
-    author: "Niccolò Machiavelli",
-    year: 1513,
-    genre: "philosophy",
-    category: "renaissance",
-  },
-  {
-    title: "Ninety-five Theses",
-    author: "Martin Luther",
-    year: 1517,
-    genre: "philosophy",
-    category: "renaissance",
-  },
-  {
-    title: "The Freedom of a Christian",
-    author: "Martin Luther",
-    year: 1520,
-    genre: "philosophy",
-    category: "renaissance",
-  },
-
-  // SCIENTIFIC PHILOSOPHY
+  // {
+  //   title: "The Essential Rumi",
+  //   author: "Rumi",
+  //   year: 1273,
+  //   genre: "philosophy",
+  //   category: "islamic",
+  // },
+  // {
+  //   title: "The Canterbury Tales",
+  //   author: "Geoffrey Chaucer",
+  //   year: 1400,
+  //   genre: "literature",
+  //   category: "renaissance",
+  // },
+  // {
+  //   title: "The Prince and Discourses on Livy",
+  //   author: "Niccolò Machiavelli",
+  //   year: 1513,
+  //   genre: "philosophy",
+  //   category: "renaissance",
+  // },
+  // {
+  //   title: "Ninety-five Theses",
+  //   author: "Martin Luther",
+  //   year: 1517,
+  //   genre: "philosophy",
+  //   category: "renaissance",
+  // },
+  // {
+  //   title: "The Freedom of a Christian",
+  //   author: "Martin Luther",
+  //   year: 1520,
+  //   genre: "philosophy",
+  //   category: "renaissance",
+  // },
   // {
   //   id: "bacon-atlantis",
   //   title: "New Atlantis",
@@ -570,13 +657,13 @@ export const READING_LIST: Book[] = [
 
   //   done: false,
   // },
-  {
-    title: "Meditations on First Philosophy",
-    author: "René Descartes",
-    year: 1641,
-    genre: "philosophy",
-    category: "renaissance",
-  },
+  // {
+  //   title: "Meditations on First Philosophy",
+  //   author: "René Descartes",
+  //   year: 1641,
+  //   genre: "philosophy",
+  //   category: "renaissance",
+  // },
   // {
   //   id: "newton-principia",
   //   title: "The Mathematical Principles of Natural Philosophy",
@@ -587,23 +674,14 @@ export const READING_LIST: Book[] = [
 
   //   done: false,
   // },
-  {
-    title:
-      "Observations upon the Prophecies of Daniel, and the Apocalypse of St. John",
-    author: "Isaac Newton",
-    year: 1733,
-    genre: "philosophy",
-    category: "renaissance",
-  },
-
-  // --- ENLIGHTENMENT ---
-  {
-    title: "Paradise Lost",
-    author: "John Milton",
-    year: 1667,
-    genre: "literature",
-    category: "enlightenment",
-  },
+  // {
+  //   title:
+  //     "Observations upon the Prophecies of Daniel, and the Apocalypse of St. John",
+  //   author: "Isaac Newton",
+  //   year: 1733,
+  //   genre: "philosophy",
+  //   category: "renaissance",
+  // },
   // {
   //   id: "milton-regained",
   //   title: "Paradise Regained",
@@ -614,139 +692,97 @@ export const READING_LIST: Book[] = [
 
   //   done: false,
   // },
-
-  // NATURE OF MAN
-  {
-    title: "Leviathan",
-    author: "Thomas Hobbes",
-    year: 1651,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "Essay Concering Human Understanding",
-    author: "John Locke",
-    year: 1690,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "A Discourse on the Origin of Inequality",
-    author: "Jean-Jacques Rousseau",
-    year: 1755,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "Emile",
-    author: "Jean-Jacques Rousseau",
-    year: 1762,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "The Social Contract",
-    author: "Jean-Jacques Rousseau",
-    year: 1762,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-
-  // --- Kant ---
-  {
-    title: "Critique of Pure Reason",
-    author: "Immanuel Kant",
-    year: 1781,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "Fundamental Principles to the Metaphysics of Morals",
-    author: "Immanuel Kant",
-    year: 1785,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "Critique of Practical Reason",
-    author: "Immanuel Kant",
-    year: 1788,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-
-  // --- Hegel ---
-  {
-    title: "The Philosophy of Right",
-    author: "Friedrich Hegel",
-    year: 1820,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  {
-    title: "The Philosophy of History",
-    author: "Friedrich Hegel",
-    year: 1837,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-  // NIETZSCHE
-  {
-    title: "Thus Spoke Zarathustra",
-    author: "Friedrich Nietzsche",
-    year: 1883,
-    genre: "philosophy",
-    category: "enlightenment",
-  },
-
-  // --- CAPITALISM ---
-  // MARX
-  {
-    title: "Communist Manifesto",
-    author: "Karl Marx",
-    year: 1848,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  {
-    title: "Capital",
-    author: "Karl Marx",
-    year: 1867,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  // DARWIN
-  {
-    title: "On the Origin of Species",
-    author: "Charles Darwin",
-    year: 1859,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  {
-    title: "The Descent of Man",
-    author: "Charles Darwin",
-    year: 1871,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  // FREUD
-  {
-    title: "The Interpretation of Dreams",
-    author: "Sigmund Freud",
-    year: 1900,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  {
-    title: "Civilization and its Discontents",
-    author: "Sigmund Freud",
-    year: 1930,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-
-  // // --- Russia ---
+  // {
+  //   title: "Essay Concering Human Understanding",
+  //   author: "John Locke",
+  //   year: 1690,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "A Discourse on the Origin of Inequality",
+  //   author: "Jean-Jacques Rousseau",
+  //   year: 1755,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "Emile",
+  //   author: "Jean-Jacques Rousseau",
+  //   year: 1762,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "The Social Contract",
+  //   author: "Jean-Jacques Rousseau",
+  //   year: 1762,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "Critique of Pure Reason",
+  //   author: "Immanuel Kant",
+  //   year: 1781,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "Critique of Practical Reason",
+  //   author: "Immanuel Kant",
+  //   year: 1788,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "The Philosophy of Right",
+  //   author: "Friedrich Hegel",
+  //   year: 1820,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "The Philosophy of History",
+  //   author: "Friedrich Hegel",
+  //   year: 1837,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "Thus Spoke Zarathustra",
+  //   author: "Friedrich Nietzsche",
+  //   year: 1883,
+  //   genre: "philosophy",
+  //   category: "enlightenment",
+  // },
+  // {
+  //   title: "Capital",
+  //   author: "Karl Marx",
+  //   year: 1867,
+  //   genre: "philosophy",
+  //   category: "capitalism",
+  // },
+  // {
+  //   title: "On the Origin of Species",
+  //   author: "Charles Darwin",
+  //   year: 1859,
+  //   genre: "philosophy",
+  //   category: "capitalism",
+  // },
+  // {
+  //   title: "The Descent of Man",
+  //   author: "Charles Darwin",
+  //   year: 1871,
+  //   genre: "philosophy",
+  //   category: "capitalism",
+  // },
+  // {
+  //   title: "The Interpretation of Dreams",
+  //   author: "Sigmund Freud",
+  //   year: 1900,
+  //   genre: "philosophy",
+  //   category: "capitalism",
+  // },
   // {
   //   id: "dostoevsky-crime",
   //   title: "Crime and Punishment",
@@ -757,29 +793,20 @@ export const READING_LIST: Book[] = [
 
   //   done: false,
   // },
-  {
-    title: "On Suicide",
-    author: "Emile Durkheim",
-    year: 1897,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  {
-    title: "The Philosophy of Money",
-    author: "Georg Simmel",
-    year: 1900,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-  {
-    title: "The Protestant Work Ethic and the Spirit of Capitalism",
-    author: "Max Weber",
-    year: 1905,
-    genre: "philosophy",
-    category: "capitalism",
-  },
-
-  // --- Modern day ---
+  // {
+  //   title: "On Suicide",
+  //   author: "Emile Durkheim",
+  //   year: 1897,
+  //   genre: "philosophy",
+  //   category: "capitalism",
+  // },
+  // {
+  //   title: "The Philosophy of Money",
+  //   author: "Georg Simmel",
+  //   year: 1900,
+  //   genre: "philosophy",
+  //   category: "capitalism",
+  // },
   // {
   //   id: "walcott-omeros",
   //   title: "Omeros",
