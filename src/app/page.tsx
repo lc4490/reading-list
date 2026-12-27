@@ -67,13 +67,13 @@ export default function ReadingListApp() {
 function Shelf({ onOpen }: { onOpen: () => void }) {
   const [filters, setFilters] = useState(NO_FILTERS);
   const [query, setQuery] = useState("");
-  const [photos, setPhotos] = useState(true);
+  const [photos, setPhotos] = useState(false);
   const [copied, setCopied] = useState("");
 
   // remembered on this device
   useEffect(() => {
     try {
-      if (localStorage.getItem("plainSpines") === "1") setPhotos(false);
+      if (localStorage.getItem("plainSpines") === "0") setPhotos(true);
     } catch {}
   }, []);
   const togglePhotos = () => {
